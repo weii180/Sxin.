@@ -2,7 +2,7 @@
  * BEAUTIFY Admin Management Logic
  */
 
-const GAS_APP_URL = 'https://script.google.com/macros/s/AKfycbywQ3IRjhFWeOw6vbAK4b-TI_Whl2tRyzjHlB-xdYxHZqnHFcjKgu_PjJMv1t8fKQIv/exec';//改您自己的GAS
+const GAS_APP_URL = 'https://script.google.com/u/0/home/projects/1rpXIpshfEXdia9EFk22flayjQkqzoO9JZoGlAHW5k9DzsVCoWK8R0bDR/edit';//改您自己的GAS
 
 // MOVE THIS TO THE TOP to ensure it's defined
 window.switchAdminTab = function (tab) {
