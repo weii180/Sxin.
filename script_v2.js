@@ -2,7 +2,7 @@
  * LINE Beauty Reservation System - Frontend Logic (v2.1)
  */
 
-const GAS_APP_URL = 'https://script.google.com/macros/s/AKfycbywQ3IRjhFWeOw6vbAK4b-TI_Whl2tRyzjHlB-xdYxHZqnHFcjKgu_PjJMv1t8fKQIv/exec';//改您自己的GAS
+const GAS_APP_URL = 'https://script.google.com/u/0/home/projects/1rpXIpshfEXdia9EFk22flayjQkqzoO9JZoGlAHW5k9DzsVCoWK8R0bDR/edit';//改您自己的GAS
 
 let currentStep = 1;
 let selectedData = {
@@ -25,7 +25,7 @@ let selectedData = {
  */
 async function initLiff() {
   try {
-    await liff.init({ liffId: '2009603120-Xi7ibdX7' });//改您自己的liffId
+    await liff.init({ liffId: '2010089206-TzniX1sL' });//改您自己的liffId
     if (!liff.isLoggedIn()) {
       liff.login();
     } else {
