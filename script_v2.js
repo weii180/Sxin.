@@ -2,7 +2,7 @@
  * LINE Beauty Reservation System - Frontend Logic (v2.1)
  */
 
-const GAS_APP_URL = 'https://script.google.com/u/0/home/projects/1rpXIpshfEXdia9EFk22flayjQkqzoO9JZoGlAHW5k9DzsVCoWK8R0bDR/edit';//改您自己的GAS
+const GAS_APP_URL = 'https://script.google.com/macros/s/AKfycbxe6JQ582u40h0O1st35438sOboJXqGau-L3r-Q270q2zAkFU8mOLL8KZRs_ow9f4E2pg/exec';//改您自己的GAS
 
 let currentStep = 1;
 let selectedData = {
